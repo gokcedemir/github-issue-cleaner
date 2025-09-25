@@ -90,6 +90,3 @@ octocat/Hello-World
   Install `jq` using your package manager (e.g., `sudo apt install jq`).
 * **API Rate Limit Exceeded:**
   Wait before retrying or double-check token permissions.
-
-
-```
