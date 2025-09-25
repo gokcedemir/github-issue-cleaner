@@ -1,4 +1,4 @@
-````markdown
+
 # 🗑️ GitHub Open Issues Deletion Script
 
 This Bash script permanently **deletes all open issues** from a specified GitHub repository using the **GitHub GraphQL API**.  
@@ -92,5 +92,4 @@ octocat/Hello-World
   Wait before retrying or double-check token permissions.
 
 
-```
 ```
